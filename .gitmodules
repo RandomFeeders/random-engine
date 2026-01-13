@@ -1,0 +1,20 @@
+[submodule "Vendor/imgui"]
+	path = Vendor/imgui
+	url = https://github.com/RandomFeeders/imgui.git
+	branch = docking
+[submodule "Vendor/glfw"]
+	path = Vendor/glfw
+	url = https://github.com/RandomFeeders/glfw.git
+	branch = 3.3-stable
+[submodule "Vendor/glm"]
+	path = Vendor/glm
+	url = https://github.com/g-truc/glm.git
+	branch = master
+[submodule "Vendor/spdlog"]
+	path = Vendor/spdlog
+	url = https://github.com/RandomFeeders/spdlog.git
+	branch = v1.x
+[submodule "Vendor/yaml-cpp"]
+	path = Vendor/yaml-cpp
+	url = https://github.com/RandomFeeders/yaml-cpp.git
+	branch = master
